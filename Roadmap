@@ -1,0 +1,21 @@
+
+Here's a complete AI learning roadmap, broken into clear phases from beginner to advanced:
+
+
+
+Click any box for deeper guidance on that topic. Here's the best approach for each phase:
+
+Phase 1 — Math & Python (2–4 months): Don't try to master math before coding. Learn Python first with NumPy/Pandas, then pick up linear algebra and calculus as needed — 3Blue1Brown's "Essence of Linear Algebra" series on YouTube is the best resource ever made for this.
+
+Phase 2 — Classical ML (2–3 months): Aurélien Géron's Hands-On Machine Learning + scikit-learn is the gold standard. Do Kaggle's intro competitions in parallel.
+
+Phase 3 — Deep Learning (3–4 months): fast.ai's top-down approach (start with working models, then understand them) beats most university curricula. Pair it with PyTorch.
+
+Phase 4 — Transformers & LLMs (3–4 months): Read the "Attention Is All You Need" paper, then watch Andrej Karpathy's "Let's build GPT from scratch" on YouTube — it's the single best thing on the internet for understanding LLMs.
+
+Phase 5 — Specialize: Pick based on your goal: NLP/LLMs if you want to work at AI companies; computer vision if robotics/autonomous systems appeal; RL for agents and games; generative AI if you're interested in creative applications.
+
+Phase 6 — MLOps: Many people skip this, but it's what separates hobbyists from engineers. Learn Docker, FastAPI, and one cloud platform.
+
+The single best method: Learn by building. Pick a project you care about at each phase and try to finish it — you'll learn 10× faster than just watching courses. Total timeline is roughly 12–18 months to go from zero to job-ready.
+
